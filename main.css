@@ -1,0 +1,679 @@
+/*! HTML5 Boilerplate v6.1.0 | MIT License | https://html5boilerplate.com/ */
+/*
+ * What follows is the result of much research on cross-browser styling.
+ * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
+ * Kroc Camen, and the H5BP dev community and team.
+ */
+/* ==========================================================================
+   Base styles: opinionated defaults
+   ========================================================================== */
+html {
+  color: #222;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+/*
+ * Remove text-shadow in selection highlight:
+ * https://twitter.com/miketaylr/status/12228805301
+ *
+ * Vendor-prefixed and regular ::selection selectors cannot be combined:
+ * https://stackoverflow.com/a/16982510/7133471
+ *
+ * Customize the background color to match your design.
+ */
+::-moz-selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+
+::selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+
+/*
+ * A better looking default horizontal rule
+ */
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #ccc;
+  margin: 1em 0;
+  padding: 0;
+}
+
+/*
+ * Remove the gap between audio, canvas, iframes,
+ * images, videos and the bottom of their containers:
+ * https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+  vertical-align: middle;
+}
+
+/*
+ * Remove default fieldset styles.
+ */
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+ * Allow only vertical resizing of textareas.
+ */
+textarea {
+  resize: vertical;
+}
+
+/* ==========================================================================
+   Browser Upgrade Prompt
+   ========================================================================== */
+.browserupgrade {
+  margin: 0.2em 0;
+  background: #ccc;
+  color: #000;
+  padding: 0.2em 0;
+}
+
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+/*sass stuff*/
+/*vars*/
+/*breakpoints*/
+/*site specific stuff*/
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 30px;
+  font-weight: 300;
+}
+
+.body-wrapper {
+  max-width: 1072px;
+  margin: 0 auto;
+  padding: 100px 0 50px 0;
+}
+
+h1, h2 {
+  font-weight: normal;
+  letter-spacing: 1px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  line-height: 40px;
+  color: black;
+}
+
+h2 {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+h3 {
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 40px;
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+}
+
+h3 + p {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+p {
+  font-size: 14px;
+  line-height: 30px;
+  color: #4A4A4A;
+}
+
+p.small {
+  font-size: 12px;
+  padding: 0;
+  margin: 0;
+  font-weight: 500;
+}
+
+nav {
+  height: 50px;
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  border-bottom: 1px solid #979797;
+  background: #000;
+  line-height: 50px;
+  padding-left: 20px;
+  z-index: 100;
+}
+nav a {
+  color: #fff;
+}
+nav.home {
+  color: #000;
+  background: #fff;
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  box-shadow: 0 0 10px #ccc;
+  border: none;
+  width: 54px;
+  height: 54px;
+  text-align: center;
+  line-height: 54px;
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+}
+nav.home .home-nav {
+  display: none;
+}
+nav.home .home-nav ul {
+  list-style-type: none;
+  text-align: left;
+  margin: 0;
+  padding: 0px;
+  position: relative;
+  padding-top: 54px;
+  overflow: auto;
+  z-index: 9;
+}
+nav.home .home-nav ul li {
+  margin: 0px;
+  padding: 5px 15px;
+  text-transform: uppercase;
+  line-height: 40px;
+  font-size: 11px;
+  font-weight: 500;
+}
+nav.home .home-nav ul li a {
+  color: #000;
+  display: block;
+}
+nav.home .home-nav ul li.active {
+  background: #eee;
+}
+nav.home .home-nav ul li.active:hover {
+  box-shadow: 0 0 0px #ccc;
+}
+nav.home .home-nav ul li:hover {
+  box-shadow: 0 0 20px #ccc;
+}
+nav.home.open {
+  width: 100%;
+  height: 100%;
+  right: 0px;
+  top: 0px;
+  text-align: right;
+  background: white;
+}
+nav.home.open:hover {
+  cursor: text;
+  background: white;
+  transition: 0.3s;
+  transform: rotate(0deg);
+}
+nav.home.open .home-nav {
+  display: block;
+}
+nav.home:hover {
+  cursor: pointer;
+  /*
+  			background: rgba(255,255,255,.5);
+  			transition: .3s; 
+  			transform: rotate(90deg);
+  */
+}
+
+.burger {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 54px;
+  height: 54px;
+  z-index: 100;
+}
+.burger:hover {
+  cursor: pointer;
+}
+.burger span {
+  width: 4px;
+  height: 4px;
+  background: #000;
+  border-radius: 18px;
+  position: absolute;
+  top: 25px;
+  left: 19px;
+  transition: 0.3s;
+}
+.burger span:nth-child(2) {
+  left: 26px;
+}
+.burger span:last-child {
+  left: 33px;
+}
+.burger.close-burger span {
+  width: 28px;
+  height: 3px;
+}
+.burger.close-burger span:first-child {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+.burger.close-burger span:nth-child(2) {
+  display: none;
+}
+.burger.close-burger span:last-child {
+  -webkit-transform: rotate(-45deg);
+  -moz-transform: rotate(-45deg);
+  -o-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  left: 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+.top-header {
+  overflow: auto;
+  clear: both;
+  padding-bottom: 60px;
+}
+.top-header .header-content {
+  float: right;
+  width: 70%;
+  padding-right: 5%;
+  box-sizing: border-box;
+}
+@media screen and (max-width: 900px) {
+  .top-header .header-content {
+    width: 100%;
+    float: none;
+    padding: 40px 60px 0px 60px;
+  }
+}
+.top-header .photo {
+  float: left;
+  width: 30%;
+  box-sizing: border-box;
+  padding: 0 60px;
+}
+.top-header .photo img {
+  width: 100%;
+  max-width: 240px;
+}
+@media screen and (max-width: 900px) {
+  .top-header .photo {
+    width: 100%;
+    float: none;
+    padding: 0px 60px;
+  }
+  .top-header .photo img {
+    max-width: 240px;
+  }
+}
+.top-header a {
+  margin: 10px 40px 10px 0;
+  display: inline-block;
+}
+
+a {
+  color: #4267b2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.feature {
+  padding: 75px 60px;
+  margin-bottom: 75px;
+  display: flex;
+}
+@media screen and (max-width: 900px) {
+  .feature {
+    margin-bottom: 0;
+  }
+}
+@media screen and (max-width: 900px) {
+  .feature {
+    display: block;
+  }
+}
+.feature .feature-left {
+  width: 50%;
+  padding-right: 5%;
+}
+@media screen and (max-width: 900px) {
+  .feature .feature-left {
+    width: 100%;
+    padding: 0;
+  }
+}
+.feature .feature-right {
+  width: 50%;
+  padding-left: 5%;
+}
+@media screen and (max-width: 900px) {
+  .feature .feature-right {
+    width: 100%;
+    padding: 0;
+  }
+}
+.feature img {
+  box-shadow: 0 0 10px #ccc;
+  margin-bottom: 20px;
+}
+.feature img:hover {
+  box-shadow: 0 0 20px #ccc;
+  transition: 0.4s;
+}
+
+.row {
+  display: flex;
+}
+@media screen and (max-width: 900px) {
+  .row {
+    display: block;
+  }
+}
+.row article {
+  padding: 75px 30px;
+  width: 47.5%;
+  margin-right: 2.5%;
+  box-sizing: border-box;
+}
+@media screen and (max-width: 900px) {
+  .row article {
+    width: 100%;
+    margin: 0;
+  }
+}
+.row article .article-content {
+  padding: 0 30px;
+  margin-bottom: 30px;
+}
+.row article:nth-child(even) {
+  margin-right: 0%;
+  margin-left: 2.5%;
+}
+@media screen and (max-width: 900px) {
+  .row article:nth-child(even) {
+    margin: 0;
+  }
+}
+
+.interior-row {
+  max-width: 700px;
+  margin: 0 auto;
+  display: block;
+}
+
+.image-feature {
+  text-align: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+}
+.image-feature img {
+  margin: 0 auto;
+}
+
+.carousel {
+  padding: 0;
+}
+
+/*customize slider*/
+.slick-list, .slick-track {
+  width: 100%;
+}
+
+.slick-arrow {
+  position: absolute;
+  top: 40%;
+  width: 30px;
+  height: 30px;
+  background: #000;
+  border-radius: 50%;
+  text-indent: -9999px;
+  z-index: 99;
+  border: none;
+}
+.slick-arrow:focus {
+  outline: none;
+}
+
+.slick-prev {
+  left: 10px;
+  background: #000 url("../img/arrow-left.png") center center no-repeat;
+  background-size: 26px 26px;
+}
+
+.slick-next {
+  right: 10px;
+  background: #000 url("../img/arrow-right.png") center center no-repeat;
+  background-size: 26px 26px;
+}
+
+/*footer*/
+footer {
+  padding: 60px;
+  max-width: 1072px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+footer .wrap a {
+  margin-right: 10px;
+}
+
+/*buttons*/
+button {
+  padding: 12px 13px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border: 1px solid #000;
+  background: transparent;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: padding 0.2s;
+}
+button:hover {
+  cursor: pointer;
+  padding: 12px 17px;
+}
+button:focus {
+  outline: none;
+}
+button.large {
+  font-size: 18px;
+  border-radius: 20px;
+  padding: 0px;
+  height: 40px;
+  line-height: 40px;
+  width: 40px;
+  text-align: center;
+  background: #000;
+  color: #fff;
+  letter-spacing: 0px;
+}
+
+.primary {
+  background: #000;
+  color: #fff;
+}
+
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+/*
+ * Hide visually and from screen readers
+ */
+.hidden {
+  display: none !important;
+}
+
+/*
+ * Hide only visually, but have it available for screen readers:
+ * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+ *
+ * 1. For long content, line feeds are not interpreted as spaces and small width
+ *    causes content to wrap 1 word per line:
+ *    https://medium.com/@jessebeach/beware-smushed-off-screen-accessible-text-5952a4c2cbfe
+ */
+.visuallyhidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  white-space: nowrap;
+  /* 1 */
+}
+
+/*
+ * Extends the .visuallyhidden class to allow the element
+ * to be focusable when navigated to via the keyboard:
+ * https://www.drupal.org/node/897638
+ */
+.visuallyhidden.focusable:active,
+.visuallyhidden.focusable:focus {
+  clip: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: static;
+  width: auto;
+  white-space: inherit;
+}
+
+/*
+ * Hide visually and from screen readers, but maintain layout
+ */
+.invisible {
+  visibility: hidden;
+}
+
+/*
+ * Clearfix: contain floats
+ *
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    `contenteditable` attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that receive the `clearfix` class.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+.clearfix:before,
+.clearfix:after {
+  content: " ";
+  /* 1 */
+  display: table;
+  /* 2 */
+}
+
+.clearfix:after {
+  clear: both;
+}
+
+/* ==========================================================================
+   EXAMPLE Media Queries for Responsive Design.
+   These examples override the primary ('mobile first') styles.
+   Modify as content requires.
+   ========================================================================== */
+@media only screen and (min-width: 35em) {
+  /* Style adjustments for viewports that meet the condition */
+}
+@media print, (-webkit-min-device-pixel-ratio: 1.25), (min-resolution: 1.25dppx), (min-resolution: 120dpi) {
+  /* Style adjustments for high resolution devices */
+}
+/* ==========================================================================
+   Print styles.
+   Inlined to avoid the additional HTTP request:
+   https://www.phpied.com/delay-loading-your-print-css/
+   ========================================================================== */
+@media print {
+  *,
+*:before,
+*:after {
+    background: transparent !important;
+    color: #000 !important;
+    /* Black prints faster */
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a,
+a:visited {
+    text-decoration: underline;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+
+  abbr[title]:after {
+    content: " (" attr(title) ")";
+  }
+
+  /*
+   * Don't show links that are fragment identifiers,
+   * or use the `javascript:` pseudo protocol
+   */
+  a[href^="#"]:after,
+a[href^="javascript:"]:after {
+    content: "";
+  }
+
+  pre {
+    white-space: pre-wrap !important;
+  }
+
+  pre,
+blockquote {
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+
+  /*
+   * Printing Tables:
+   * http://css-discuss.incutio.com/wiki/Printing_Tables
+   */
+  thead {
+    display: table-header-group;
+  }
+
+  tr,
+img {
+    page-break-inside: avoid;
+  }
+
+  p,
+h2,
+h3 {
+    orphans: 3;
+    widows: 3;
+  }
+
+  h2,
+h3 {
+    page-break-after: avoid;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
