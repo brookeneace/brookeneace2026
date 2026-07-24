@@ -160,8 +160,7 @@ header {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 0 20px 0 0;
   border-right: 1px solid #CFC7BC;
 }
@@ -169,13 +168,42 @@ header {
 .intro-title {
   width: 70%;
   display: flex;
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 0 0 20px 20px;
 }
 
 p {
   color: #4E4A45;
+}
+
+.experience-table {
+  width: 100%;
+  font-size: 12px;
+  line-height: 17px;
+  border-collapse: collapse;
+  margin-bottom: 50px;
+}
+
+.experience-table tr {
+  border-bottom: 1px solid #CFC7BC;
+}
+
+.experience-table tr td {
+  padding: 20px 10px 20px 0;
+  width: 35%;
+}
+
+.experience-table tr td.dates {
+  width: 20%;
+}
+
+.experience-table tr td.titles {
+  width: 45%;
+}
+
+.experience-table tr span {
+  font-weight: 600;
+  display: block;
 }
 
 .top {
@@ -199,16 +227,14 @@ p {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 20px;
   border-left: 1px solid #CFC7BC;
 }
 .right-aligned .row-left {
   width: 70%;
-  display: flex;
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  /*display: flex;*/
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 20px;
 }
 .right-aligned .top {
@@ -257,8 +283,7 @@ footer .right-aligned h1 a {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 20px;
   border-right: 1px solid #CFC7BC;
   text-align: right;
@@ -268,9 +293,8 @@ footer .right-aligned h1 a {
 }
 .left-aligned .row-right {
   width: 70%;
-  display: flex;
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  /*display: flex;*/
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 20px;
 }
 
@@ -290,8 +314,7 @@ footer .right-aligned h1 a {
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    /* pushes one item to top and one to bottom */
+    justify-content: space-between; /* pushes one item to top and one to bottom */
     padding: 20px;
     border-right: 0px solid #CFC7BC;
     text-align: left;
@@ -302,11 +325,9 @@ footer .right-aligned h1 a {
   .left-aligned .row-right {
     width: 100%;
     display: flex;
-    align-items: flex-end;
-    /* vertical bottom alignment */
+    align-items: flex-end; /* vertical bottom alignment */
     padding: 20px;
   }
-
   .right-aligned {
     min-height: 608px;
     display: block;
@@ -324,16 +345,14 @@ footer .right-aligned h1 a {
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    /* pushes one item to top and one to bottom */
+    justify-content: space-between; /* pushes one item to top and one to bottom */
     padding: 20px;
     border-left: 0px solid #CFC7BC;
   }
   .right-aligned .row-left {
     width: 100%;
     display: flex;
-    align-items: flex-end;
-    /* vertical bottom alignment */
+    align-items: flex-end; /* vertical bottom alignment */
     padding: 20px;
   }
   .right-aligned .top {
@@ -503,7 +522,6 @@ body.menu-open .side-menu {
   .side-menu {
     width: 100vw;
   }
-
   .menu-overlay {
     display: none;
   }
@@ -547,8 +565,7 @@ body.menu-open {
   padding: 0;
   position: absolute;
   width: 1px;
-  white-space: nowrap;
-  /* 1 */
+  white-space: nowrap; /* 1 */
 }
 
 /*
@@ -587,10 +604,8 @@ body.menu-open {
  */
 .clearfix:before,
 .clearfix:after {
-  content: " ";
-  /* 1 */
-  display: table;
-  /* 2 */
+  content: " "; /* 1 */
+  display: table; /* 2 */
 }
 
 .clearfix:after {
@@ -615,48 +630,40 @@ body.menu-open {
    ========================================================================== */
 @media print {
   *,
-*:before,
-*:after {
+  *:before,
+  *:after {
     background: transparent !important;
-    color: #000 !important;
-    /* Black prints faster */
+    color: #000 !important; /* Black prints faster */
     -webkit-box-shadow: none !important;
     box-shadow: none !important;
     text-shadow: none !important;
   }
-
   a,
-a:visited {
+  a:visited {
     text-decoration: underline;
   }
-
   a[href]:after {
     content: " (" attr(href) ")";
   }
-
   abbr[title]:after {
     content: " (" attr(title) ")";
   }
-
   /*
    * Don't show links that are fragment identifiers,
    * or use the `javascript:` pseudo protocol
    */
   a[href^="#"]:after,
-a[href^="javascript:"]:after {
+  a[href^="javascript:"]:after {
     content: "";
   }
-
   pre {
     white-space: pre-wrap !important;
   }
-
   pre,
-blockquote {
+  blockquote {
     border: 1px solid #999;
     page-break-inside: avoid;
   }
-
   /*
    * Printing Tables:
    * http://css-discuss.incutio.com/wiki/Printing_Tables
@@ -664,21 +671,18 @@ blockquote {
   thead {
     display: table-header-group;
   }
-
   tr,
-img {
+  img {
     page-break-inside: avoid;
   }
-
   p,
-h2,
-h3 {
+  h2,
+  h3 {
     orphans: 3;
     widows: 3;
   }
-
   h2,
-h3 {
+  h3 {
     page-break-after: avoid;
   }
 }

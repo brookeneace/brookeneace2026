@@ -241,6 +241,33 @@ p{
   color: $medium-black-text; 
 }
 
+.experience-table {
+  width: 100%;
+  font-size: 12px;
+  line-height: 17px;
+  border-collapse: collapse;
+  margin-bottom: 50px;
+}
+.experience-table tr {
+  border-bottom: 1px solid $border-color;
+}
+.experience-table tr td {
+  padding: 20px 10px 20px 0;
+  width: 35%;
+}
+.experience-table tr td.dates {
+  width: 20%;
+}
+.experience-table tr td.titles {
+  width: 45%;
+}
+.experience-table tr span {
+  font-weight: 600;
+  display: block;
+}
+
+
+
 
 .top{font-weight: 600;}
 
@@ -265,7 +292,7 @@ p{
   
   .row-left{
     width: 70%; 
-    display: flex;
+    /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
     padding: 20px; 
   }
@@ -325,7 +352,7 @@ footer .right-aligned{
   
   .row-right{
     width: 70%; 
-    display: flex;
+    /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
     padding: 20px; 
   }
