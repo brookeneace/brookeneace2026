@@ -8,10 +8,10 @@
     </div>
     <div class="row-right">
         <div><?php echo date('Y'); ?><br/>
-            This site was designed with Figma and built and custom code</div>
+            This site was designed with Figma and hand-coded, with the help of a little AI</div>
         <div class="description">
             <p><a href="https://www.linkedin.com/in/brookeneace/" class="footer-link" target="_blank">LinkedIn <img src="img/external-link.svg" class="footer-icon"/></a><br/><a href="https://www.instagram.com/brookeneace/" class="footer-link" target="_blank">Instagram <img src="img/external-link.svg" class="footer-icon"/></a></p>
-            <p>Austin, TX </p>
+            <p>📍 Dallas, TX </p>
         </div>
     </div>
 </section>

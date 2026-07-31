@@ -19,7 +19,7 @@
 <section class="right-aligned smaller-height">
 	<div class="top">
 		<div class="bio">
-			<h1>I want to work with people who value the same things I do: Good design, strategic innovation, and strong relationships based on mutual respect and open collaboration. Let’s make good products together.</h1>
+			<h1>I'm passionate about design as a business tool. <br/><br/>I want to work with people who value the same things I do: Creating value, strategic innovation, and strong relationships based on mutual respect and open collaboration. Let’s make something together.</h1>
 			
 		</div>
 		<div></div>

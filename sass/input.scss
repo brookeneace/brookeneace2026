@@ -193,6 +193,14 @@ h1.jumbo{
   line-height: 80%; 
 }
 
+@media (max-width: 900px) {
+  h1.jumbo{
+  font-size: 87px;
+  letter-spacing: -8%;
+  line-height: 80%; 
+  }
+}
+
 h2{
   font-family: "Manrope", sans-serif;
   font-size: 24px;
@@ -205,6 +213,13 @@ button{
   border: 2px solid $link;
   background: transparent;
   border-radius:42px;
+  transition: .3s;
+  &:hover{
+        background-color: $link;
+        box-shadow: 0 0 2px 1px #ddedf0;
+        cursor:pointer; 
+        color: $dark-paper;
+  }
 }
 
 a {
@@ -236,6 +251,38 @@ header{
   align-items: flex-end; /* vertical bottom alignment */
   padding: 0 0 20px 20px; 
 }
+
+
+/* Mobile */
+@media (max-width: 900px) {
+
+  header{
+    min-height: 208px;
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid $border-color;
+    padding: 0 0 20px 0;
+  }
+
+    .intro{
+    width: 100%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* pushes one item to top and one to bottom */
+    padding: 0 0px 0 0;
+    border-right:0px solid $border-color;
+  }
+
+  .intro-title{
+    width: 100%; 
+    display: flex;
+    align-items: flex-end; /* vertical bottom alignment */
+    padding: 80px 0 0px 0px; 
+  }
+}
+
+
+
 
 p{
   color: $medium-black-text; 
@@ -280,7 +327,9 @@ p{
   &.smaller-height{
     min-height: 408px;
   }
+  
   h1{margin-bottom:20px;}
+  
   .row-right{
     width: 30%; 
     display: flex;
@@ -294,13 +343,13 @@ p{
     width: 70%; 
     /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
-    padding: 20px; 
+    padding: 20px 20px 20px 0; 
   }
   
   .top{
     justify-content: flex-end;
     width: 70%; 
-    padding: 20px; 
+    padding: 20px 20px 20px 0; 
     p{
       font-weight: 300;
     }
@@ -354,8 +403,12 @@ footer .right-aligned{
     width: 70%; 
     /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
-    padding: 20px; 
+    padding: 20px 0 20px 20px; 
   }
+}
+
+.extra-margin-top{
+  margin-top:20px;
 }
 
 /* Mobile */
@@ -372,7 +425,7 @@ footer .right-aligned{
       display: flex;
       flex-direction: column;
       justify-content: space-between; /* pushes one item to top and one to bottom */
-      padding: 20px;
+      padding: 20px 0;
       border-right:0px solid $border-color;
       text-align: left;
       p, h1, .date{
@@ -382,9 +435,8 @@ footer .right-aligned{
     
     .row-right{
       width: 100%; 
-      display: flex;
-      align-items: flex-end; /* vertical bottom alignment */
-      padding: 20px; 
+      display: block;
+      padding: 20px 0; 
     }
   }
   
@@ -395,7 +447,7 @@ footer .right-aligned{
     border-bottom: 1px solid $border-color;
     padding: 20px 0;
     &.smaller-height{
-      min-height: 408px;
+      min-height: 208px;
     }
     h1{margin-bottom:20px;}
     .row-right{
@@ -403,7 +455,7 @@ footer .right-aligned{
       display: flex;
       flex-direction: column;
       justify-content: space-between; /* pushes one item to top and one to bottom */
-      padding: 20px;
+      padding: 20px 0;
       border-left:0px solid $border-color;
     }
     
@@ -411,13 +463,13 @@ footer .right-aligned{
       width: 100%; 
       display: flex;
       align-items: flex-end; /* vertical bottom alignment */
-      padding: 20px; 
+      padding: 20px 0; 
     }
     
     .top{
       justify-content: flex-end;
-      width: 70%; 
-      padding: 20px; 
+      width: 100%; 
+      padding: 20px 0; 
       p{
         font-weight: 300;
       }
@@ -602,6 +654,7 @@ body.menu-open {
 
 .bio{
   display: block; 
+  max-width:800px; 
 }
 
 /* ==========================================================================

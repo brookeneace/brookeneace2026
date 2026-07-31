@@ -6,7 +6,7 @@
 		<div class="top">Brooke Neace</div>
 		
 		
-		<div class="bottom">
+		<div class="bottom extra-margin-top">
 		<p>Hello, I’m a multidisciplinary designer and strategic product leader. </p>
 		
 		<p>I have 10+ years of experience driving growth and scaling products in e-commerce, telecommunications, and food service industries.</p>
