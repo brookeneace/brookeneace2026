@@ -38,10 +38,10 @@
 <section class="left-aligned">
 	
 	<div class="row-left">
-		<div class="date">2025-Present</div>
+		<div class="date">2022-2024</div>
 		<div class="description">
 			<p>Product design</p>
-			<h1>AT&T safety and security product evolution</h1>
+			<h1>Kroger pricing systems design</h1>
 			<button>See more</button>
 		</div>
 	</div>
@@ -57,10 +57,10 @@
 		
 	</div>
 	<div class="row-right">
-		<div class="date">2025-Present</div>
+		<div class="date">2022-2024</div>
 		<div class="description">
 			<p>Product design</p>
-			<h1>AT&T safety and security product evolution</h1>
+			<h1>Kroger ad, display, and offers automation</h1>
 			<button>See more</button>
 		</div>
 	</div>

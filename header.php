@@ -33,7 +33,7 @@
 
   <div class="side-menu-content">
     <div class="menu-top">
-      <img src="img/initials.svg" alt="Brooke Neace" class="menu-logo">
+      <a href="index.php"><img src="img/initials.svg" alt="Brooke Neace" class="menu-logo"></a>
       <nav>
         <div class="links">
           <a href="index.php" class="main">Work</a>

@@ -9,7 +9,7 @@
 		
 		
 	</div>
-	<div class="intro-title"><h1 class="jumbo">Hello 🌵</h1></div>
+	<div class="intro-title"><h1 class="jumbo">Hello</h1></div>
 	
 	
 	

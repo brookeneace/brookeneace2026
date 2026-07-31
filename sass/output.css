@@ -469,10 +469,19 @@ footer .right-aligned h1 a {
   gap: 0rem;
 }
 
-.links .main {
-  display: block;
-  font-size: clamp(2rem, 5vw, 4rem);
-  line-height: 1;
+.links a {
+  line-height: 1; /* Extremely tight text */
+  margin-bottom: 6px; /* Explicit separation between link rows */
+  color: inherit;
+  text-decoration: none;
+  font-size: 140px;
+  letter-spacing: -8%;
+  font-family: "Playfair Display", serif;
+  display: inline-block;
+  line-height: 0.8; /* Collapses the text tightly */
+  height: 0.9em; /* Forces a strict bounding box */
+  overflow: hidden; /* Chops off anything spilling outside the box */
+  vertical-align: bottom; /* Prevents text alignment shifting */
 }
 
 .info {
@@ -487,16 +496,6 @@ footer .right-aligned h1 a {
 .info .description p {
   margin-bottom: 0px;
   padding-bottom: 0px;
-}
-
-.menu-top a.main {
-  color: inherit;
-  text-decoration: none;
-  font-size: clamp(8rem, 5vw, 4rem);
-  line-height: 90%;
-  letter-spacing: -8%;
-  line-height: 80%;
-  font-family: "Playfair Display", serif;
 }
 
 .menu-bottom {
