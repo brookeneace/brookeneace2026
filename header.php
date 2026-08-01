@@ -41,10 +41,10 @@
           <a href="contact.php" class="main">Contact</a>
         </div>
         <div class="info">
-          <div><?php echo date('Y'); ?></div>
+          <div class="date"><?php echo date('Y'); ?></div>
           <div class="description">
-              <p><a href="https://www.linkedin.com/in/brookeneace/" class="footer-link" target="_blank">LinkedIn <img src="img/external-link.svg" class="footer-icon"/></a><br/><a href="https://www.instagram.com/brookeneace/" class="footer-link" target="_blank">Instagram <img src="img/external-link.svg" class="footer-icon"/></a></p>
-              <p>Location in Austin, TX </p>
+              <p class="firstp"><a href="https://www.linkedin.com/in/brookeneace/" class="footer-link" target="_blank">LinkedIn <img src="img/external-link.svg" class="footer-icon"/></a><br/><a href="https://www.instagram.com/brookeneace/" class="footer-link" target="_blank">Instagram <img src="img/external-link.svg" class="footer-icon"/></a></p>
+              <p>📍 Dallas, TX </p>
           </div>
           
         </div>
