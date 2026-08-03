@@ -29,7 +29,13 @@
 		<div class="description">
 			<p>Product design</p>
 			<h1>AT&T safety and security product evolution</h1>
-			<button>See more</button>
+			<button
+				class="project-drawer-trigger"
+				data-drawer="drawer-att-security"
+				aria-controls="drawer-att-security"
+				aria-expanded="false">
+				View Project
+			</button>
 		</div>
 	</div>
 </section>
@@ -42,7 +48,13 @@
 		<div class="description">
 			<p>Product design</p>
 			<h1>Kroger pricing systems design</h1>
-			<button>See more</button>
+			<button
+				class="project-drawer-trigger"
+				data-drawer="drawer-kroger-pricing"
+				aria-controls="drawer-kroger-pricing"
+				aria-expanded="false">
+				View Project
+			</button>
 		</div>
 	</div>
 	
@@ -61,9 +73,21 @@
 		<div class="description">
 			<p>Product design</p>
 			<h1>Kroger ad, display, and offers automation</h1>
-			<button>See more</button>
+			<button
+				class="project-drawer-trigger"
+				data-drawer="drawer-kroger-automation"
+				aria-controls="drawer-kroger-automation"
+				aria-expanded="false">
+				View Project
+			</button>
 		</div>
 	</div>
 </section>
+
+<div class="project-drawer-overlay" aria-hidden="true"></div>
+
+<?php include 'includes/case-studies/att-security.php'; ?>
+<?php include 'includes/case-studies/kroger-pricing.php'; ?>
+<?php include 'includes/case-studies/kroger-automation.php'; ?>
 
  <?php include 'footer.php'; ?>

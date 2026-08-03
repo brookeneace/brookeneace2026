@@ -736,6 +736,296 @@ body.menu-open {
   max-width:800px; 
 }
 
+
+/* ==========================================================
+   Project case study drawer
+   ========================================================== */
+
+.project-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+
+  background: rgba(0, 0, 0, 0.32);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 250ms ease,
+    visibility 250ms ease;
+}
+
+.project-drawer-overlay.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+
+.project-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 200;
+
+  width: 60vw;
+  height: 100vh;
+  height: 100dvh;
+
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+
+  color: #161616;
+  background: #f4f1eb;
+
+  transform: translateX(100%);
+  visibility: hidden;
+
+  transition:
+    transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 350ms ease;
+}
+
+.project-drawer.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+
+body.project-drawer-open {
+  overflow: hidden;
+}
+
+
+.project-drawer-header {
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+
+  padding: 20px;
+
+  border-bottom: 1px solid #cfc7bc;
+}
+
+.project-drawer-header p {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+.project-drawer-category {
+  color: #161616;
+}
+
+.project-drawer-date {
+  color: #4e4a45;
+  text-transform: uppercase;
+}
+
+
+.project-drawer-close {
+  flex: 0 0 auto;
+
+  padding: 5px 16px;
+
+  border: none;
+  border-radius: 999px;
+
+  color: #f4f1eb;
+  background: #6e8098;
+
+  font-size: 14px;
+  line-height: 1.4;
+
+  cursor: pointer;
+}
+
+.project-drawer-close:hover,
+.project-drawer-close:focus-visible {
+  color: #f4f1eb;
+  background: #4e4a45;
+}
+
+
+.project-drawer-content {
+  flex: 1;
+  min-height: 0;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+
+  box-sizing: border-box;
+  padding: 40px 20px 20px;
+}
+
+
+.project-drawer-intro {
+  display: grid;
+  grid-template-columns: 7fr 3fr;
+  align-items: start;
+  gap: 3rem;
+
+  margin-bottom: 40px;
+}
+
+.project-drawer-intro h2 {
+  margin: 0;
+
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 6vw, 100px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+}
+
+.project-drawer-summary {
+  max-width: 36rem;
+  margin-top: 0;
+
+  line-height: 1.6;
+}
+
+
+.project-drawer-image {
+  display: block;
+
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+
+  margin-bottom: 60px;
+
+  object-fit: cover;
+  background: #cfc7bc;
+}
+
+
+.star-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 30px;
+
+  margin-bottom: 80px;
+}
+
+.star-section {
+  padding-top: 15px;
+  border-top: 1px solid #cfc7bc;
+}
+
+.star-section p {
+  margin-top: 0;
+}
+
+.star-label {
+  margin-bottom: 20px;
+
+  color: #161616;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.star-section p:last-child {
+  max-width: 42rem;
+  line-height: 1.65;
+}
+
+
+.project-drawer-footer {
+  display: grid;
+  grid-template-columns: 7fr 3fr;
+  align-items: end;
+  gap: 3rem;
+
+  padding-top: 20px;
+  padding-bottom: 30px;
+
+  border-top: 1px solid #cfc7bc;
+}
+
+.project-drawer-footer p {
+  max-width: 36rem;
+  margin: 0;
+}
+
+.project-drawer-footer a {
+  color: #161616;
+  text-align: right;
+}
+
+
+/* Make the project buttons stay above the drawer overlay only when needed */
+.project-drawer-trigger {
+  position: relative;
+}
+
+
+/* Tablet and mobile */
+@media (max-width: 968px) {
+
+  .project-drawer {
+    width: 100vw;
+  }
+
+  .project-drawer-intro {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .project-drawer-intro h2 {
+    font-size: clamp(48px, 14vw, 87px);
+  }
+
+  .star-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .project-drawer-footer {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .project-drawer-footer a {
+    text-align: left;
+  }
+
+}
+
+
+/* Small mobile */
+@media (max-width: 600px) {
+
+  .project-drawer-header {
+    padding: 16px;
+  }
+
+  .project-drawer-content {
+    padding: 30px 16px 16px;
+  }
+
+  .project-drawer-image {
+    margin-bottom: 40px;
+  }
+
+  .star-layout {
+    margin-bottom: 50px;
+  }
+
+}
+
+
 /* ==========================================================================
    Helper classes
    ========================================================================== */
