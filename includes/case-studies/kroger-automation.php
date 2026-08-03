@@ -7,7 +7,7 @@
   aria-labelledby="drawer-kroger-automation-title"
 >
   <div class="project-drawer-header">
-	<p>2025–Present | Product design</p>
+	<p>2022–2024 | Product design</p>
 
 	<button
 	  class="project-drawer-close"
@@ -19,35 +19,31 @@
   </div>
 
   <div class="project-drawer-content">
-	<h2 id="drawer-kroger-automation-title">
-	 ajsdaljsdlajdla
-	</h2>
+	
 
-	<img
-	  src="img/att-security-preview.jpg"
-	  alt="Preview of the AT&T safety and security product experience"
-	>
+
 
 	<div class="star-layout">
 	  <section>
-		<h3>Situation</h3>
-		<p>Your situation copy here.</p>
+		<h2 id="drawer-kroger-automation-title">
+	 	Kroger ad, display, and<br/>offers automation
+		</h2>
+		
 	  </section>
 
 	  <section>
-		<h3>Task</h3>
+	  <p>Your situation copy here.</p>
 		<p>Your task copy here.</p>
-	  </section>
-
-	  <section>
-		<h3>Action</h3>
 		<p>Your action copy here.</p>
+		<p>Your results copy here.</p>
 	  </section>
 
-	  <section>
-		<h3>Result</h3>
-		<p>Your result copy here.</p>
-	  </section>
+	 
 	</div>
+
+		<img
+	  src="img/att-security-preview.jpg"
+	  alt="Preview of the Kroger ad, display, and offers automation product experience"
+	>
   </div>
 </aside>

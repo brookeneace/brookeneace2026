@@ -541,7 +541,7 @@ footer .right-aligned{
   position: fixed;
   top: 0;
   right: 0;
-  width: 90vw;
+  width: 80vw;
   height: 100vh;
   background: #f4f1eb;
   transform: translateX(100%);
@@ -585,12 +585,12 @@ footer .right-aligned{
 }
 
 .links{
-  flex: 7;
+  flex: 6;
 }
 
 
 .info {
-  flex: 3;
+  flex: 4;
 }
 
 .links {
@@ -770,7 +770,7 @@ body.menu-open {
   right: 0;
   z-index: 200;
 
-  width: 60vw;
+  width: 80vw;
   height: 100vh;
   height: 100dvh;
 
@@ -803,15 +803,11 @@ body.project-drawer-open {
 
 .project-drawer-header {
   flex: 0 0 auto;
-
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 2rem;
-
   padding: 20px;
-
-  border-bottom: 1px solid #cfc7bc;
 }
 
 .project-drawer-header p {
@@ -849,7 +845,6 @@ body.project-drawer-open {
 .project-drawer-close:hover,
 .project-drawer-close:focus-visible {
   color: #f4f1eb;
-  background: #4e4a45;
 }
 
 
@@ -862,7 +857,7 @@ body.project-drawer-open {
   -webkit-overflow-scrolling: touch;
 
   box-sizing: border-box;
-  padding: 40px 20px 20px;
+  padding: 10px 20px 20px;
 }
 
 
@@ -871,18 +866,18 @@ body.project-drawer-open {
   grid-template-columns: 7fr 3fr;
   align-items: start;
   gap: 3rem;
-
   margin-bottom: 40px;
 }
 
-.project-drawer-intro h2 {
+.project-drawer-content h2 {
   margin: 0;
-
   font-family: "Playfair Display", serif;
-  font-size: clamp(48px, 6vw, 100px);
+  font-size: 34px;
+  letter-spacing: -2px;
   font-weight: 400;
-  line-height: 0.9;
-  letter-spacing: -0.05em;
+  padding: 0;
+  margin: 0;
+  line-height: 100%;
 }
 
 .project-drawer-summary {

@@ -34,7 +34,7 @@
 				data-drawer="drawer-att-security"
 				aria-controls="drawer-att-security"
 				aria-expanded="false">
-				View Project
+				View project
 			</button>
 		</div>
 	</div>
@@ -53,7 +53,7 @@
 				data-drawer="drawer-kroger-pricing"
 				aria-controls="drawer-kroger-pricing"
 				aria-expanded="false">
-				View Project
+				View project
 			</button>
 		</div>
 	</div>
@@ -78,7 +78,7 @@
 				data-drawer="drawer-kroger-automation"
 				aria-controls="drawer-kroger-automation"
 				aria-expanded="false">
-				View Project
+				View project
 			</button>
 		</div>
 	</div>
