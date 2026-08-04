@@ -230,6 +230,12 @@ a {
   color: $link;
 }
 
+img{
+  width:100%; 
+  height:auto; 
+  display: block; /* Removes unwanted bottom whitespace */
+  }
+
 /*structure*/
 
 header{
@@ -323,7 +329,6 @@ p{
 // .top{font-weight: 600;}
 
 .right-aligned{
-  min-height: 608px;
   display: flex;
   width: 100%;
   border-bottom: 1px solid $border-color;
@@ -347,7 +352,7 @@ p{
     width: 70%; 
     /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
-    padding: 20px 20px 20px 0; 
+    padding: 0px 20px 0px 0; 
   }
   
   .top{
@@ -385,8 +390,13 @@ footer .right-aligned{
   }
 }
 
+.footer-icon{
+  display:inline-block; 
+  width:15px; 
+  height:auto; 
+}
+
 .left-aligned{
-  min-height: 608px;
   display: flex;
   width: 100%;
   border-bottom: 1px solid $border-color;
@@ -409,7 +419,7 @@ footer .right-aligned{
     width: 70%; 
     /*display: flex;*/
     align-items: flex-end; /* vertical bottom alignment */
-    padding: 20px 0 20px 20px; 
+    padding: 0px 0 0px 20px; 
   }
 }
 
@@ -420,7 +430,6 @@ footer .right-aligned{
 /* Mobile */
 @media (max-width: 900px) {
   .left-aligned{
-    min-height: 608px;
     display: block;
     width: 100%;
     border-bottom: 1px solid $border-color;
@@ -447,7 +456,6 @@ footer .right-aligned{
   }
   
   .right-aligned{
-    min-height: 608px;
     display: block;
     width: 100%;
     border-bottom: 1px solid $border-color;
