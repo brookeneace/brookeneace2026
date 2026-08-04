@@ -19,6 +19,7 @@
 </footer>
 <script src="js/menu.js"></script>
 <script src="js/project-drawers.js"></script>
+<script src="js/accordions.js"></script>
 <!-- Google Analytics: change UA-XXXXX-Y to be your site's ID. -->
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-111509992-2"></script>

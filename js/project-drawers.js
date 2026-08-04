@@ -96,3 +96,20 @@
 	}
   });
 })();
+
+document.querySelectorAll(".case-study-toggle").forEach((button) => {
+
+	button.addEventListener("click", () => {
+
+		const drawer = button.closest(".project-drawer");
+		const more = drawer.querySelector(".case-study-more");
+
+		more.classList.toggle("is-open");
+
+		button.textContent = more.classList.contains("is-open")
+			? "Show less –"
+			: "Show more +";
+
+	});
+
+});

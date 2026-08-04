@@ -475,7 +475,7 @@ footer .right-aligned{
     
     .row-left{
       width: 100%; 
-      display: flex;
+      display: block;
       align-items: flex-end; /* vertical bottom alignment */
       padding: 20px 0; 
     }
@@ -943,6 +943,18 @@ body.project-drawer-open {
   line-height: 1.65;
 }
 
+.star-layout button{
+  margin: 10px 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  color: $link; 
+  font-size: 16px; 
+  &:hover{
+    color: $link;
+    box-shadow: none;
+  }
+}
 
 .project-drawer-footer {
   display: grid;
@@ -970,6 +982,23 @@ body.project-drawer-open {
 /* Make the project buttons stay above the drawer overlay only when needed */
 .project-drawer-trigger {
   position: relative;
+}
+
+.case-study-more {
+    display: none;
+    overflow: hidden;
+    transition: .35s ease;
+}
+
+.case-study-more > div {
+    overflow: hidden;
+}
+
+.case-study-more.is-open {
+    display: block;
+    p:first-child{
+      margin-top:0px; 
+    }
 }
 
 
@@ -1024,6 +1053,152 @@ body.project-drawer-open {
 
   .star-layout {
     margin-bottom: 50px;
+  }
+
+}
+
+.competencies {
+  width: 100%;
+  button{
+    border-radius: none;
+    padding: 0px;
+    margin: 0px;
+    &:hover{
+      background-color: transparent;
+      color: $almost-black-text;
+      border: none;
+      box-shadow: none;
+    }
+  }
+}
+
+.competencies > h2 {
+  margin-bottom: 2rem;
+}
+
+.competency-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.competency-item:last-child {
+  border-bottom: 0px transparent;
+}
+
+.competency-trigger {
+  width: 100%;
+  min-height: 100px;
+  padding: 2rem 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+  border: 0;
+  background: transparent;
+  color: inherit;
+
+  font: inherit;
+  font-size: 24px;
+  font-weight: 300;
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.competency-trigger:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+
+/* Large plus icon */
+.competency-icon {
+  position: relative;
+  flex: 0 0 auto;
+
+  width: 40px;
+  height: 40px;
+}
+
+.competency-icon::before,
+.competency-icon::after {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 40px;
+  height: 3px;
+
+  background: currentColor;
+
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+
+  transition: transform 250ms ease;
+}
+
+.competency-icon::after {
+  transform:
+    translate(-50%, -50%)
+    rotate(90deg);
+}
+
+
+/* Plus becomes an X */
+.competency-trigger[aria-expanded="true"]
+.competency-icon::before {
+  transform:
+    translate(-50%, -50%)
+    rotate(45deg);
+}
+
+.competency-trigger[aria-expanded="true"]
+.competency-icon::after {
+  transform:
+    translate(-50%, -50%)
+    rotate(135deg);
+}
+
+
+/* Expandable panel */
+.competency-panel {
+  display: grid;
+  grid-template-rows: 1fr;
+
+  transition: grid-template-rows 350ms ease;
+}
+
+.competency-panel[hidden] {
+  display: grid;
+  grid-template-rows: 0fr;
+}
+
+.competency-panel-inner {
+  overflow: hidden;
+}
+
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .competency-trigger {
+    min-height: 120px;
+    padding: 1.5rem 0;
+  }
+
+  .competency-panel-inner p {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .competency-icon,
+  .competency-icon::before,
+  .competency-icon::after {
+    width: 30px;
   }
 
 }

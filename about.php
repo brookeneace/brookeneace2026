@@ -146,7 +146,130 @@
 
 <section class="right-aligned">
 	<div class="row-left">
+		<h1 id="competencies-title">Skills</h1>
+		<section class="competencies" aria-labelledby="competencies-title">
 		
+		  <div class="competency-item is-open">
+		
+			<button
+			  class="competency-trigger"
+			  type="button"
+			  aria-expanded="true"
+			  aria-controls="competency-collaboration"
+			>
+			  <span>Collaboration &amp; leadership</span>
+		
+			  <span class="competency-icon" aria-hidden="true"></span>
+			</button>
+		
+			<div
+			  class="competency-panel"
+			  id="competency-collaboration"
+			>
+			  <div class="competency-panel-inner">
+				<p>
+				  Strategic planning, cross-functional collaboration and leadership,
+				  conflict resolution, mentoring, workshop facilitation, written and
+				  visual communication, technical and business acumen, complex
+				  storytelling, and UX consulting.
+				</p>
+			  </div>
+			</div>
+		
+		  </div>
+		
+		
+		  <div class="competency-item">
+		
+			<button
+			  class="competency-trigger"
+			  type="button"
+			  aria-expanded="false"
+			  aria-controls="competency-methods"
+			>
+			  <span>Methods and design thinking</span>
+		
+			  <span class="competency-icon" aria-hidden="true"></span>
+			</button>
+		
+			<div
+			  class="competency-panel"
+			  id="competency-methods"
+			  hidden
+			>
+			  <div class="competency-panel-inner">
+				<p>
+				  Product discovery, user interviews, journey mapping, service
+				  blueprints, systems thinking, workshop design, concept development,
+				  prototyping, usability testing, information architecture, and
+				  design strategy.
+				</p>
+			  </div>
+			</div>
+		
+		  </div>
+		
+		
+		  <div class="competency-item">
+		
+			<button
+			  class="competency-trigger"
+			  type="button"
+			  aria-expanded="false"
+			  aria-controls="competency-software"
+			>
+			  <span>Software</span>
+		
+			  <span class="competency-icon" aria-hidden="true"></span>
+			</button>
+		
+			<div
+			  class="competency-panel"
+			  id="competency-software"
+			  hidden
+			>
+			  <div class="competency-panel-inner">
+				<p>
+				  Figma, FigJam, Adobe Creative Cloud, Miro, Jira, Confluence,
+				  analytics platforms, prototyping tools, and collaborative product
+				  development software.
+				</p>
+			  </div>
+			</div>
+		
+		  </div>
+		
+		
+		  <div class="competency-item">
+		
+			<button
+			  class="competency-trigger"
+			  type="button"
+			  aria-expanded="false"
+			  aria-controls="competency-code"
+			>
+			  <span>Code</span>
+		
+			  <span class="competency-icon" aria-hidden="true"></span>
+			</button>
+		
+			<div
+			  class="competency-panel"
+			  id="competency-code"
+			  hidden
+			>
+			  <div class="competency-panel-inner">
+				<p>
+				  Semantic HTML, responsive CSS, Sass, JavaScript, PHP templates,
+				  Git, GitHub, accessibility-minded front-end implementation, and
+				  translating design systems into production-ready interfaces.
+				</p>
+			  </div>
+			</div>
+		
+		  </div>
+		
+		</section>
 	</div>
 	<div class="row-right">
 		<div class="date">core competencies</div>

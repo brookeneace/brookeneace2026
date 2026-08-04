@@ -30,12 +30,22 @@
 		</h2>
 	  </section>
 
-	 	<section>
-	  <p>Your situation copy here.</p>
-		<p>Your task copy here.</p>
-		<p>Your action copy here.</p>
-		<p>Your results copy here.</p>
-	  </section>
+	 <section>
+		 <p>Your situation copy here.</p>
+		 <p>Your task copy here.</p>
+		 
+		 <div class="case-study-more">
+			 
+				 <p>Your action copy here.</p>
+				 <p>Your results copy here.</p>
+		 
+		 </div>
+		 
+		 <button class="case-study-toggle">
+			 Show more +
+		 </button>
+		 
+	   </section>
 
 	 
 	</div>
