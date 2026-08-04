@@ -7,7 +7,7 @@
   aria-labelledby="drawer-att-security-title"
 >
   <div class="project-drawer-header">
-	<p>2025–Present | Product design</p>
+	<p>2025–Present</p>
 
 	<button
 	  class="project-drawer-close"
@@ -41,7 +41,7 @@
 	</div>
 
 		<img
-	  src="img/att-security-preview.jpg"
+	  src="img/att-security-preview.png"
 	  alt="Preview of the AT&T safety and security product experience">
 
   </div>

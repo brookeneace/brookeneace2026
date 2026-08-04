@@ -22,7 +22,9 @@
 
 <section class="right-aligned">
 	<div class="row-left">
-		
+		<img
+	  	src="img/att-security-preview.png"
+	  	alt="Preview of the AT&T safety and security product experience">
 	</div>
 	<div class="row-right">
 		<div class="date">2025-Present</div>
@@ -59,14 +61,20 @@
 	</div>
 	
 	<div class="row-right">
-		
+		<img
+	  	src="img/kroger-pricing-preview.png"
+	 	alt="Preview of the Kroger pricing systems design experience"
+		>
 	</div>
 </section>
 
 
 <section class="right-aligned">
 	<div class="row-left">
-		
+		<img
+	  	src="img/kroger-automation-preview.png"
+	  	alt="Preview of the Kroger ad, display, and offers automation product experience"
+		>
 	</div>
 	<div class="row-right">
 		<div class="date">2022-2024</div>

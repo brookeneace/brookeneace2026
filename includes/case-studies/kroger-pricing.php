@@ -7,7 +7,7 @@
   aria-labelledby="drawer-kroger-pricing-title"
 >
   <div class="project-drawer-header">
-	<p>2022–2024 | Product design</p>
+	<p>2022–2024</p>
 
 	<button
 	  class="project-drawer-close"
@@ -41,7 +41,7 @@
 	</div>
 
 	<img
-	  src="img/att-security-preview.jpg"
+	  src="img/kroger-pricing-preview.png"
 	  alt="Preview of the Kroger pricing systems design experience"
 	>
   </div>
