@@ -4,7 +4,7 @@
 <section class="right-aligned">
     <div class="row-left">
         <h1>Let’s collaborate on something<br/>
-           <a href=""> brooke.neace@gmail.com</a></h1>
+           <a href="mailto:brooke.neace@gmail.com"> brooke.neace@gmail.com</a></h1>
     </div>
     <div class="row-right">
         <div><?php echo date('Y'); ?><br/>

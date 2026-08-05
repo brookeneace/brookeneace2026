@@ -19,16 +19,14 @@
 <section class="right-aligned smaller-height">
 	<div class="top">
 		<div class="bio">
-			<h1>I’m passionate about solving complex problems through thoughtful, high-quality design.</h1>
-			<p>Originally a fine artist, I turned to the world of design in college. From there, my passion for visual and strategic problem solving flourished. My enthusiasm lies in the relationship between strategy and design. I got my MBA in 2022 after realizing I liked learning about the business side of design while working on product teams.</p>
+			<h1>I am passionate about solving complex problems through thoughtful, high-quality design that bridges strategy and creativity.</h1>
+			<p>My journey began as a fine artist, but I quickly gravitated toward digital design in college, where I discovered the satisfaction of building user-centric solutions through front-end development. This hands-on experience sparked my interest in the intersection of business and design, leading me to earn my MBA in 2022 to deepen my understanding of how design drives business outcomes.</p>
 			
-			<p>I have experience collaborating and leading multidisciplinary teams, guiding projects from initial concept to final production, and writing code. In my current role, I work closely with stakeholders to bring ideas to life. As a principal designer, I am a strong operator who people turn to to get the job done.</p>
+			<p>With extensive experience collaborating with and leading multidisciplinary teams, I excel at guiding projects from initial concept through to final production—including writing code when needed. In my current role as a principal designer, I work closely with stakeholders to transform ideas into impactful products. I am known as a strong operator and a go-to problem solver who gets things done.</p>
 			
-			<p>I am passionate about pushing the limits of my knowledge and I like learning about the back end systems that power the customer experience. </p>
+			<p>I am always eager to expand my knowledge, especially when it comes to understanding the backend systems that power seamless customer experiences. My curiosity drives me to continually push the boundaries of what’s possible in design and technology.</p>
 			
-			<p>When not designing, I’m an extroverted introvert who enjoys being outside, doing home projects, yoga, pilates, hiking, golf, traveling, and a lot of other things. I also like pinot noir, a lot.</p>
-			
-			<p>Currently living and working in sunny Austin, TX. </p>
+			<p>Outside of work, I’m an extroverted introvert who enjoys the outdoors, home projects, yoga, pilates, hiking, golf, and travel. I also have a particular fondness for pinot noir and cats. Originally from the Midwest, I’ve lived in Austin and now call Dallas, TX home.</p>
 		</div>
 		<div></div>
 	</div>

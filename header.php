@@ -53,7 +53,7 @@
 
     <div class="menu-bottom">
       <p>Let’s collaborate on something<br/>
-         <a href=""> brooke.neace@gmail.com</a></p>
+         <a href="mailto:brooke.neace@gmail.com"> brooke.neace@gmail.com</a></p>
     </div>
   </div>
 </aside>
