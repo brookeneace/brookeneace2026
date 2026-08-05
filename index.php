@@ -23,11 +23,11 @@
 <section class="right-aligned">
 	<div class="row-left">
 		<img
-	  	src="img/att-security-preview.png"
+	  	src="img/att-security-preview2.png"
 	  	alt="Preview of the AT&T safety and security product experience">
 	</div>
 	<div class="row-right">
-		<div class="date">2025-Present</div>
+		<div class="date">2024-Present</div>
 		<div class="description">
 			<p>Product design</p>
 			<h1>AT&T safety and security product evolution</h1>
@@ -72,7 +72,7 @@
 <section class="right-aligned">
 	<div class="row-left">
 		<img
-	  	src="img/kroger-automation-preview.png"
+	  	src="img/kroger-pricingpersonas-preview.png"
 	  	alt="Preview of the Kroger ad, display, and offers automation product experience"
 		>
 	</div>
@@ -80,11 +80,11 @@
 		<div class="date">2022-2024</div>
 		<div class="description">
 			<p>Product design</p>
-			<h1>Kroger ad, display, and offers automation</h1>
+			<h1>Pricing personas</h1>
 			<button
 				class="project-drawer-trigger"
-				data-drawer="drawer-kroger-automation"
-				aria-controls="drawer-kroger-automation"
+				data-drawer="drawer-kroger-pricingpersonas"
+				aria-controls="drawer-kroger-pricingpersonas"
 				aria-expanded="false">
 				View project
 			</button>
@@ -96,6 +96,6 @@
 
 <?php include 'includes/case-studies/att-security.php'; ?>
 <?php include 'includes/case-studies/kroger-pricing.php'; ?>
-<?php include 'includes/case-studies/kroger-automation.php'; ?>
+<?php include 'includes/case-studies/kroger-pricingpersonas.php'; ?>
 
  <?php include 'footer.php'; ?>
