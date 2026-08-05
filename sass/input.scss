@@ -203,6 +203,8 @@ h1.jumbo{
   letter-spacing: -8%;
   line-height: 80%; 
   }
+
+
 }
 
 h2{
@@ -305,9 +307,19 @@ p{
   border-collapse: collapse;
   margin-bottom: 50px;
 }
+
+.no-bottom-margin{
+  margin-bottom: 0px;
+}
+
 .experience-table tr {
   border-bottom: 1px solid $border-color;
 }
+
+.experience-table tr.no-bottom-border {
+  border-bottom: 0px solid $border-color;
+}
+
 .experience-table tr td {
   padding: 20px 10px 20px 0;
   width: 35%;
@@ -478,6 +490,10 @@ footer .right-aligned{
       display: block;
       align-items: flex-end; /* vertical bottom alignment */
       padding: 20px 0; 
+    }
+
+    .hide-on-mobile{
+      display:none; 
     }
     
     .top{
@@ -816,6 +832,10 @@ body.project-drawer-open {
   justify-content: space-between;
   gap: 2rem;
   padding: 20px;
+
+  background-color: rgb(244 241 235 / 60%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Required for Safari support */
 }
 
 .project-drawer-header p {
@@ -1116,7 +1136,7 @@ body.project-drawer-open {
 .competency-icon {
   position: relative;
   flex: 0 0 auto;
-
+  color:$link; 
   width: 40px;
   height: 40px;
 }

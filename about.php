@@ -32,7 +32,7 @@
 		</div>
 		<div></div>
 	</div>
-	<div class="row-right">
+	<div class="row-right hide-on-mobile">
 		<div class="date">more about me</div>
 		
 	</div>
@@ -124,14 +124,14 @@
 				  
 				  <h1>Certificates</h1>	
 				  
-					<table class="experience-table">
+					<table class="experience-table no-bottom-margin">
 						<tr class="experience-row">
 							<td class="titles"><span>Nielsen Norman Group</span>
 								</td>
 								<td>UXC (User Experience Certificate), UX Management</td>
 								<td class="dates">2023</td>
 						</tr>
-						<tr>
+						<tr class="no-bottom-border">
 							<td class="titles"><span>LUMA Institute</span>
 								</td>
 								<td>UX Practitioner</td>
@@ -271,7 +271,7 @@
 		
 		</section>
 	</div>
-	<div class="row-right">
+	<div class="row-right hide-on-mobile">
 		<div class="date">core competencies</div>
 		
 	</div>
