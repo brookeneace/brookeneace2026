@@ -153,6 +153,7 @@ button {
   background: transparent;
   border-radius: 42px;
   transition: 0.3s;
+  color: #161616;
 }
 button:hover {
   background-color: #6E8098;
@@ -168,8 +169,7 @@ a {
 img {
   width: 100%;
   height: auto;
-  display: block;
-  /* Removes unwanted bottom whitespace */
+  display: block; /* Removes unwanted bottom whitespace */
 }
 
 /*structure*/
@@ -185,8 +185,7 @@ header {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 0 20px 0 0;
   border-right: 1px solid #CFC7BC;
 }
@@ -194,8 +193,7 @@ header {
 .intro-title {
   width: 70%;
   display: flex;
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 0 0 20px 20px;
 }
 
@@ -208,22 +206,18 @@ header {
     border-bottom: 1px solid #CFC7BC;
     padding: 0 0 20px 0;
   }
-
   .intro {
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    /* pushes one item to top and one to bottom */
+    justify-content: space-between; /* pushes one item to top and one to bottom */
     padding: 0 0px 0 0;
     border-right: 0px solid #CFC7BC;
   }
-
   .intro-title {
     width: 100%;
     display: flex;
-    align-items: flex-end;
-    /* vertical bottom alignment */
+    align-items: flex-end; /* vertical bottom alignment */
     padding: 80px 0 0px 0px;
   }
 }
@@ -285,16 +279,14 @@ p {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 20px;
   border-left: 1px solid #CFC7BC;
 }
 .right-aligned .row-left {
   width: 70%;
   /*display: flex;*/
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 0px 20px 0px 0;
 }
 .right-aligned .top {
@@ -350,8 +342,7 @@ footer .right-aligned h1 a {
   width: 30%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  /* pushes one item to top and one to bottom */
+  justify-content: space-between; /* pushes one item to top and one to bottom */
   padding: 20px;
   border-right: 1px solid #CFC7BC;
   text-align: right;
@@ -362,8 +353,7 @@ footer .right-aligned h1 a {
 .left-aligned .row-right {
   width: 70%;
   /*display: flex;*/
-  align-items: flex-end;
-  /* vertical bottom alignment */
+  align-items: flex-end; /* vertical bottom alignment */
   padding: 0px 0 0px 20px;
 }
 
@@ -386,8 +376,7 @@ footer .right-aligned h1 a {
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    /* pushes one item to top and one to bottom */
+    justify-content: space-between; /* pushes one item to top and one to bottom */
     padding: 20px 0;
     border-right: 0px solid #CFC7BC;
     text-align: left;
@@ -400,7 +389,6 @@ footer .right-aligned h1 a {
     display: block;
     padding: 20px 0;
   }
-
   .right-aligned {
     display: block;
     width: 100%;
@@ -417,16 +405,14 @@ footer .right-aligned h1 a {
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    /* pushes one item to top and one to bottom */
+    justify-content: space-between; /* pushes one item to top and one to bottom */
     padding: 20px 0;
     border-left: 0px solid #CFC7BC;
   }
   .right-aligned .row-left {
     width: 100%;
     display: block;
-    align-items: flex-end;
-    /* vertical bottom alignment */
+    align-items: flex-end; /* vertical bottom alignment */
     padding: 20px 0;
   }
   .right-aligned .hide-on-mobile {
@@ -438,6 +424,19 @@ footer .right-aligned h1 a {
     padding: 20px 0;
   }
   .right-aligned .top p {
+    font-weight: 300;
+  }
+  footer .right-aligned {
+    min-height: 332px;
+    border-bottom: 0px;
+  }
+  footer .right-aligned h1 {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+  footer .right-aligned h1 a {
+    font-family: "Manrope", sans-serif;
+    letter-spacing: 0px;
     font-weight: 300;
   }
 }
@@ -503,15 +502,13 @@ footer .right-aligned h1 a {
   transition: transform 300ms ease;
   z-index: 100;
   box-sizing: border-box;
-  overflow: hidden;
-  /* Don't let the panel itself scroll */
+  overflow: hidden; /* Don't let the panel itself scroll */
 }
 
 .side-menu-content {
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   color: #161616;
   overflow-y: auto;
   padding: 20px;
@@ -555,24 +552,18 @@ footer .right-aligned h1 a {
 }
 
 .links a {
-  line-height: 1;
-  /* Extremely tight text */
-  margin-bottom: 6px;
-  /* Explicit separation between link rows */
+  line-height: 1; /* Extremely tight text */
+  margin-bottom: 6px; /* Explicit separation between link rows */
   color: inherit;
   text-decoration: none;
   font-size: 140px;
   letter-spacing: -8%;
   font-family: "Playfair Display", serif;
   display: inline-block;
-  line-height: 0.8;
-  /* Collapses the text tightly */
-  height: 0.85em;
-  /* Forces a strict bounding box */
-  overflow: hidden;
-  /* Chops off anything spilling outside the box */
-  vertical-align: bottom;
-  /* Prevents text alignment shifting */
+  line-height: 0.8; /* Collapses the text tightly */
+  height: 0.85em; /* Forces a strict bounding box */
+  overflow: hidden; /* Chops off anything spilling outside the box */
+  vertical-align: bottom; /* Prevents text alignment shifting */
 }
 
 .info {
@@ -611,53 +602,40 @@ footer .right-aligned h1 a {
     flex-direction: column;
     gap: 2rem;
   }
-
   .links,
-.info {
+  .info {
     width: 100%;
   }
-
   .info {
     gap: 2rem;
   }
-
   .info {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2rem;
     align-items: start;
   }
-
   .description {
     margin-top: 0;
     padding-bottom: 40px;
   }
-
   .firstp {
     margin-top: 0px;
   }
-
   .links a {
-    line-height: 1;
-    /* Extremely tight text */
-    margin-bottom: 6px;
-    /* Explicit separation between link rows */
+    line-height: 1; /* Extremely tight text */
+    margin-bottom: 6px; /* Explicit separation between link rows */
     color: inherit;
     text-decoration: none;
     font-size: 87px;
     letter-spacing: -8%;
     font-family: "Playfair Display", serif;
     display: inline-block;
-    line-height: 0.8;
-    /* Collapses the text tightly */
-    height: 0.85em;
-    /* Forces a strict bounding box */
-    overflow: hidden;
-    /* Chops off anything spilling outside the box */
-    vertical-align: bottom;
-    /* Prevents text alignment shifting */
+    line-height: 0.8; /* Collapses the text tightly */
+    height: 0.85em; /* Forces a strict bounding box */
+    overflow: hidden; /* Chops off anything spilling outside the box */
+    vertical-align: bottom; /* Prevents text alignment shifting */
   }
-
   .menu-bottom {
     font-size: 22px;
     letter-spacing: 0px;
@@ -681,7 +659,6 @@ body.menu-open .side-menu {
   .side-menu {
     width: 100vw;
   }
-
   .menu-overlay {
     display: none;
   }
@@ -754,8 +731,7 @@ body.project-drawer-open {
   padding: 20px;
   background-color: rgba(244, 241, 235, 0.6);
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  /* Required for Safari support */
+  -webkit-backdrop-filter: blur(10px); /* Required for Safari support */
 }
 
 .project-drawer-header p {
@@ -924,27 +900,22 @@ body.project-drawer-open {
   .project-drawer {
     width: 100vw;
   }
-
   .project-drawer-intro {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-
   .project-drawer-intro h2 {
     font-size: clamp(48px, 14vw, 87px);
   }
-
   .star-layout {
     grid-template-columns: 1fr;
     gap: 35px;
   }
-
   .project-drawer-footer {
     grid-template-columns: 1fr;
     align-items: start;
     gap: 2rem;
   }
-
   .project-drawer-footer a {
     text-align: left;
   }
@@ -954,15 +925,12 @@ body.project-drawer-open {
   .project-drawer-header {
     padding: 16px;
   }
-
   .project-drawer-content {
     padding: 30px 16px 16px;
   }
-
   .project-drawer-image {
     margin-bottom: 40px;
   }
-
   .star-layout {
     margin-bottom: 50px;
   }
@@ -1075,15 +1043,13 @@ body.project-drawer-open {
     min-height: 120px;
     padding: 1.5rem 0;
   }
-
   .competency-panel-inner p {
     padding-right: 0;
     padding-left: 0;
   }
-
   .competency-icon,
-.competency-icon::before,
-.competency-icon::after {
+  .competency-icon::before,
+  .competency-icon::after {
     width: 30px;
   }
 }
@@ -1114,8 +1080,7 @@ body.project-drawer-open {
   padding: 0;
   position: absolute;
   width: 1px;
-  white-space: nowrap;
-  /* 1 */
+  white-space: nowrap; /* 1 */
 }
 
 /*
@@ -1154,10 +1119,8 @@ body.project-drawer-open {
  */
 .clearfix:before,
 .clearfix:after {
-  content: " ";
-  /* 1 */
-  display: table;
-  /* 2 */
+  content: " "; /* 1 */
+  display: table; /* 2 */
 }
 
 .clearfix:after {
@@ -1182,48 +1145,40 @@ body.project-drawer-open {
    ========================================================================== */
 @media print {
   *,
-*:before,
-*:after {
+  *:before,
+  *:after {
     background: transparent !important;
-    color: #000 !important;
-    /* Black prints faster */
+    color: #000 !important; /* Black prints faster */
     -webkit-box-shadow: none !important;
     box-shadow: none !important;
     text-shadow: none !important;
   }
-
   a,
-a:visited {
+  a:visited {
     text-decoration: underline;
   }
-
   a[href]:after {
     content: " (" attr(href) ")";
   }
-
   abbr[title]:after {
     content: " (" attr(title) ")";
   }
-
   /*
    * Don't show links that are fragment identifiers,
    * or use the `javascript:` pseudo protocol
    */
   a[href^="#"]:after,
-a[href^="javascript:"]:after {
+  a[href^="javascript:"]:after {
     content: "";
   }
-
   pre {
     white-space: pre-wrap !important;
   }
-
   pre,
-blockquote {
+  blockquote {
     border: 1px solid #999;
     page-break-inside: avoid;
   }
-
   /*
    * Printing Tables:
    * http://css-discuss.incutio.com/wiki/Printing_Tables
@@ -1231,21 +1186,18 @@ blockquote {
   thead {
     display: table-header-group;
   }
-
   tr,
-img {
+  img {
     page-break-inside: avoid;
   }
-
   p,
-h2,
-h3 {
+  h2,
+  h3 {
     orphans: 3;
     widows: 3;
   }
-
   h2,
-h3 {
+  h3 {
     page-break-after: avoid;
   }
 }
