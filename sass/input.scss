@@ -26,6 +26,13 @@ html {
   font-style: normal;
 }
 
+.playfair{
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
 // <uniquifier>: Use a unique and descriptive class name
 // <weight>: Use a value from 200 to 800
 
@@ -262,7 +269,12 @@ header{
   width: 70%; 
   display: flex;
   align-items: flex-end; /* vertical bottom alignment */
-  padding: 0 0 20px 20px; 
+  padding: 0 0 0px 20px; 
+}
+
+.avatar{
+max-width: 210px;
+width: 100%;
 }
 
 
@@ -357,7 +369,7 @@ p{
     display: flex;
     flex-direction: column;
     justify-content: space-between; /* pushes one item to top and one to bottom */
-    padding: 20px;
+    padding: 0 0 0 20px;
     border-left:1px solid $border-color;
   }
   
@@ -409,6 +421,13 @@ footer .right-aligned{
   height:auto; 
 }
 
+.button-icon{
+  display:inline-block; 
+  width:15px; 
+  height:auto; 
+  margin-left:5px;
+}
+
 .left-aligned{
   display: flex;
   width: 100%;
@@ -420,7 +439,7 @@ footer .right-aligned{
     display: flex;
     flex-direction: column;
     justify-content: space-between; /* pushes one item to top and one to bottom */
-    padding: 20px;
+    padding: 0 20px 0 0;
     border-right:1px solid $border-color;
     text-align: right;
     p, h1, .date{

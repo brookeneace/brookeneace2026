@@ -20,6 +20,13 @@ html {
   font-style: normal;
 }
 
+.playfair {
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
 .manrope {
   font-family: "Manrope", sans-serif;
   font-optical-sizing: auto;
@@ -194,7 +201,12 @@ header {
   width: 70%;
   display: flex;
   align-items: flex-end; /* vertical bottom alignment */
-  padding: 0 0 20px 20px;
+  padding: 0 0 0px 20px;
+}
+
+.avatar {
+  max-width: 210px;
+  width: 100%;
 }
 
 /* Mobile */
@@ -280,7 +292,7 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: space-between; /* pushes one item to top and one to bottom */
-  padding: 20px;
+  padding: 0 0 0 20px;
   border-left: 1px solid #CFC7BC;
 }
 .right-aligned .row-left {
@@ -329,6 +341,13 @@ footer .right-aligned h1 a {
   height: auto;
 }
 
+.button-icon {
+  display: inline-block;
+  width: 15px;
+  height: auto;
+  margin-left: 5px;
+}
+
 .left-aligned {
   display: flex;
   width: 100%;
@@ -343,7 +362,7 @@ footer .right-aligned h1 a {
   display: flex;
   flex-direction: column;
   justify-content: space-between; /* pushes one item to top and one to bottom */
-  padding: 20px;
+  padding: 0 20px 0 0;
   border-right: 1px solid #CFC7BC;
   text-align: right;
 }

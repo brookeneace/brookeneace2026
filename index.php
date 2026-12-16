@@ -4,20 +4,45 @@
 	
 	<div class="intro">
 		<div class="top">Brooke Neace</div>
-		
-		
+	
 		<div class="bottom extra-margin-top">
-		<p>Hello, I’m a multidisciplinary designer and strategic product leader. </p>
+		<p><b>Hello, I’m a multidisciplinary designer and strategic product leader.</b></p>
 		
 		<p>I have 10+ years of experience driving growth and scaling products in e-commerce, telecommunications, and food service industries.</p>
-		</div>
+		<br/>
+		<img src="img/avatar.png" alt="Brooke Neace photo" class="avatar"/>	
+	</div>
 		
 	</div>
-	<div class="intro-title"><h1 class="jumbo">Selected<br/>works</h1></div>
+	<div class="intro-title">
+		<h1>Great design doesn't happen in isolation. It happens when people, data, and technology come together to solve complex problems. I enjoy connecting those dots, bringing teams together around a shared vision and creating experiences that serve the bigger picture.</h1>
+	</div>
 	
 	
 	
 </header>
+
+
+<section class="left-aligned">
+	
+	<div class="row-left">
+		<div class="date">2026</div>
+		<div class="description">
+			<p>Product design</p>
+			<h1>My 2026, wrapped</h1>
+			<button>
+				View in figma slides <img src="img/external-link.svg" class="button-icon"/>
+			</button>
+		</div>
+	</div>
+	
+	<div class="row-right">
+		<img
+	  	src="img/2026wrapped.png"
+	 	alt="Preview of my 2026 wrapped experience"
+		>
+	</div>
+</section>
 
 
 <section class="right-aligned">
