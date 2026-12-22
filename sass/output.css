@@ -348,6 +348,39 @@ footer .right-aligned h1 a {
   margin-left: 5px;
 }
 
+.svg-button {
+  color: #6E8098;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 16px 32px;
+  border: 2px solid #6E8098;
+  background: transparent;
+  border-radius: 42px;
+  transition: 0.3s;
+  color: #161616;
+  display: inline-block;
+}
+.svg-button:hover {
+  background-color: #6E8098;
+  box-shadow: 0 0 2px 1px #ddedf0;
+  cursor: pointer;
+  color: #EFEAE2;
+}
+.svg-button svg {
+  color: #6E8098;
+  margin-left: 5px;
+  width: 15px;
+  height: auto;
+  transition: 0.3s;
+}
+
+.svg-button:hover {
+  color: #EFEAE2;
+}
+.svg-button:hover svg {
+  color: #EFEAE2;
+}
+
 .left-aligned {
   display: flex;
   width: 100%;
