@@ -9,8 +9,7 @@
 		<p><b>Hello, I’m a multidisciplinary designer and strategic product leader.</b></p>
 		
 		<p>I have 10+ years of experience driving growth and scaling products in e-commerce, telecommunications, and food service industries.</p>
-		<br/>
-		<img src="img/avatar.png" alt="Brooke Neace photo" class="avatar"/>	
+	
 	</div>
 		
 	</div>
@@ -30,9 +29,17 @@
 		<div class="description">
 			<p>Product design</p>
 			<h1>My 2026, wrapped</h1>
-			<button>
-				View in figma slides <img src="img/external-link.svg" class="button-icon"/>
-			</button>
+			<a
+ 			 href="https://www.figma.com/deck/AUFOx5KDB25FuyNjwE1USe/Brooke-2026-wrapped?node-id=1-104&viewport=-26%2C145%2C0.33&t=gxIaLr3zxSjmm1HM-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+ 			 target="_blank"
+ 			 rel="noopener noreferrer"
+  			 class="svg-button" >
+				View in figma slides 
+				<svg width="15" height="15" viewBox="0 0 15 15" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+					<path d="M14.0615 11.8125H12.0615V3.62207L1.40039 14.0811L0 12.6533L10.8584 2H2.62402V0H14.0615V11.8125Z" />
+				</svg>
+			</a>
+
 		</div>
 	</div>
 	
